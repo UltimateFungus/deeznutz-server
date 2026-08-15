@@ -1,1 +1,0 @@
-- [WebSocket workflow readiness](workflow-port-readiness.md) — console workflows for WebSocket-only Node servers should avoid a workflow-level port probe.
